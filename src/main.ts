@@ -85,13 +85,13 @@ for (let i = 0; i < workers.length; i++) {
 // array to hold the image URLs for the numbers 0-9
 const numImgCol: string[] = [];
 for (let i = 0; i < 10; i++) {
-  numImgCol.push(`/images/button${i}.png`);
+  numImgCol.push(`${import.meta.env.BASE_URL}images/button${i}.png`);
 }
 
 // create the plus signs for the growth rate display
 for (let i = 0; i < workers.length; i++) {
   const plusImg = document.createElement("img");
-  plusImg.src = `/images/plus.png`;
+  plusImg.src = `${import.meta.env.BASE_URL}images/plus.png`;
   plusImg.alt = "Plus";
   plusImg.className = `plus${i + 1}`;
   // plusImg.style.filter = "invert(1)";
